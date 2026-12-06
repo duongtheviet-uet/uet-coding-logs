@@ -1,0 +1,54 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-bxfn124_\main.py", line 9, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-bxfn124_\main.py", line 3, in index_of_k
+    if arrr[i] == k:
+       ^^^^
+NameError: name 'arrr' is not defined. Did you mean: 'arr'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-gsiczgye\main.py", line 9, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-gsiczgye\main.py", line 3, in index_of_k
+    if arrr[i] == k:
+       ^^^^
+NameError: name 'arrr' is not defined. Did you mean: 'arr'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-nla87jce\main.py", line 9, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-nla87jce\main.py", line 3, in index_of_k
+    if arrr[i] == k:
+       ^^^^
+NameError: name 'arrr' is not defined. Did you mean: 'arr'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-30aht958\main.py", line 9, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-30aht958\main.py", line 3, in index_of_k
+    if arrr[i] == k:
+       ^^^^
+NameError: name 'arrr' is not defined. Did you mean: 'arr'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-xhukrhmn\main.py", line 9, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-xhukrhmn\main.py", line 3, in index_of_k
+    if arrr[i] == k:
+       ^^^^
+NameError: name 'arrr' is not defined. Did you mean: 'arr'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-fxvt1ur1\main.py", line 9, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-fxvt1ur1\main.py", line 3, in index_of_k
+    if arrr[i] == k:
+       ^^^^
+NameError: name 'arrr' is not defined. Did you mean: 'arr'?

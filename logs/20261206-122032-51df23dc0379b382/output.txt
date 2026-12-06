@@ -1,0 +1,21 @@
+=== #1 ===
+True
+None
+=== #2 ===
+True
+None
+=== #3 ===
+True
+None
+=== #4 ===
+True
+None
+=== #5 ===
+True
+None
+=== #6 ===
+False
+None
+=== #7 ===
+False
+None

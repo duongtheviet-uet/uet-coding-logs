@@ -1,0 +1,81 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-1_8_i8ef\main.py", line 17, in <module>
+    print(uses_only(word, letters))
+          ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-1_8_i8ef\main.py", line 4, in uses_only
+    for i in word:
+             ^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-m4e8vbcf\main.py", line 17, in <module>
+    print(uses_only(word, letters))
+          ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-m4e8vbcf\main.py", line 4, in uses_only
+    for i in word:
+             ^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-wc2r7gny\main.py", line 17, in <module>
+    print(uses_only(word, letters))
+          ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-wc2r7gny\main.py", line 4, in uses_only
+    for i in word:
+             ^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-8o7b0icu\main.py", line 17, in <module>
+    print(uses_only(word, letters))
+          ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-8o7b0icu\main.py", line 4, in uses_only
+    for i in word:
+             ^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-tcb5yjqp\main.py", line 17, in <module>
+    print(uses_only(word, letters))
+          ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-tcb5yjqp\main.py", line 4, in uses_only
+    for i in word:
+             ^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-7pdw76wc\main.py", line 17, in <module>
+    print(uses_only(word, letters))
+          ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-7pdw76wc\main.py", line 4, in uses_only
+    for i in word:
+             ^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-yhb37lix\main.py", line 17, in <module>
+    print(uses_only(word, letters))
+          ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-yhb37lix\main.py", line 4, in uses_only
+    for i in word:
+             ^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-136zx__e\main.py", line 17, in <module>
+    print(uses_only(word, letters))
+          ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-136zx__e\main.py", line 4, in uses_only
+    for i in word:
+             ^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-v9_rlnwf\main.py", line 17, in <module>
+    print(uses_only(word, letters))
+          ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-v9_rlnwf\main.py", line 4, in uses_only
+    for i in word:
+             ^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
