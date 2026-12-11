@@ -1,0 +1,11 @@
+a = list(map(int, input().split()))
+d = {'positives':0,'negative':0,'zeros':0}
+for x in a:
+  if x > 0:
+    d['positive'] += 1
+  elif x < 0:
+    d['negatives'] += 1
+  elif x = 0:
+    d['zeros'] += 1
+print(d)
+    

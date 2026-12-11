@@ -1,0 +1,4 @@
+=== #2 ===
+{'positives': 0, 'negative': 0, 'zeros': 3}
+=== #4 ===
+{'positives': 1, 'negative': 0, 'zeros': 0}

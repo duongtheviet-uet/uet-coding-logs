@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-ga_e4yjx\main.py", line 8, in <module>
+    le += 1
+TypeError: can only concatenate tuple (not "int") to tuple
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-fyyq98hs\main.py", line 6, in <module>
+    chan += 1
+TypeError: can only concatenate tuple (not "int") to tuple
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-p0n2ijc8\main.py", line 8, in <module>
+    le += 1
+TypeError: can only concatenate tuple (not "int") to tuple
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-sldsbz42\main.py", line 6, in <module>
+    chan += 1
+TypeError: can only concatenate tuple (not "int") to tuple
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-92m3pk71\main.py", line 8, in <module>
+    le += 1
+TypeError: can only concatenate tuple (not "int") to tuple

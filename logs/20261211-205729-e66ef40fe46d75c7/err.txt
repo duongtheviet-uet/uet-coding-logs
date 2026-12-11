@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-hfia34dg\main.py", line 3, in <module>
+    print(a[k:]+a[:k])
+            ^
+NameError: name 'k' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-0pqzr3op\main.py", line 3, in <module>
+    print(a[k:]+a[:k])
+            ^
+NameError: name 'k' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-lebokog6\main.py", line 3, in <module>
+    print(a[k:]+a[:k])
+            ^
+NameError: name 'k' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-u2mec00h\main.py", line 3, in <module>
+    print(a[k:]+a[:k])
+            ^
+NameError: name 'k' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-pkq6nj7n\main.py", line 3, in <module>
+    print(a[k:]+a[:k])
+            ^
+NameError: name 'k' is not defined

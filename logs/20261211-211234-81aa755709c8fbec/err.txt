@@ -1,0 +1,29 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-5dpltz2o\main.py", line 2, in <module>
+    print(a[0] + a[-1] + a[::-1])
+          ~~~~~~~~~~~~~^~~~~~~~~
+TypeError: unsupported operand type(s) for +: 'int' and 'tuple'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-_bqg3zks\main.py", line 2, in <module>
+    print(a[0] + a[-1] + a[::-1])
+          ~~~~~~~~~~~~~^~~~~~~~~
+TypeError: unsupported operand type(s) for +: 'int' and 'tuple'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-7wjsisn0\main.py", line 2, in <module>
+    print(a[0] + a[-1] + a[::-1])
+          ~~~~~~~~~~~~~^~~~~~~~~
+TypeError: unsupported operand type(s) for +: 'int' and 'tuple'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-7vp7oh6f\main.py", line 2, in <module>
+    print(a[0] + a[-1] + a[::-1])
+          ~~~~~~~~~~~~~^~~~~~~~~
+TypeError: unsupported operand type(s) for +: 'int' and 'tuple'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-k17nfp4x\main.py", line 1, in <module>
+    a = tuple(map(int, input().split()))
+ValueError: invalid literal for int() with base 10: 'a'
