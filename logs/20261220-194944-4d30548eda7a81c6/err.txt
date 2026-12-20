@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-ajo1kddi\main.py", line 1
+    def selection_sort(arr):
+IndentationError: unexpected indent
+=== #2 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-xejy8nom\main.py", line 1
+    def selection_sort(arr):
+IndentationError: unexpected indent
+=== #3 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-_sg9v1y9\main.py", line 1
+    def selection_sort(arr):
+IndentationError: unexpected indent
+=== #4 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-dceax0fc\main.py", line 1
+    def selection_sort(arr):
+IndentationError: unexpected indent
+=== #5 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-zaiv15e5\main.py", line 1
+    def selection_sort(arr):
+IndentationError: unexpected indent

@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-zmnc70p9\main.py", line 9, in <module>
+    print(count_occurrences(arr,x))
+                            ^^^
+NameError: name 'arr' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-6fujbaan\main.py", line 9, in <module>
+    print(count_occurrences(arr,x))
+                            ^^^
+NameError: name 'arr' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-azpbnqv8\main.py", line 9, in <module>
+    print(count_occurrences(arr,x))
+                            ^^^
+NameError: name 'arr' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-zmm5ngon\main.py", line 9, in <module>
+    print(count_occurrences(arr,x))
+                            ^^^
+NameError: name 'arr' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-7_g0moam\main.py", line 9, in <module>
+    print(count_occurrences(arr,x))
+                            ^^^
+NameError: name 'arr' is not defined

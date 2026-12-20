@@ -1,0 +1,29 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-gmo2ppri\main.py", line 4, in <module>
+    for i in range(n - 1, -1, -1):
+             ~~~~~^^^^^^^^^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-cuui5ptq\main.py", line 4, in <module>
+    for i in range(n - 1, -1, -1):
+             ~~~~~^^^^^^^^^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-2l3urc0p\main.py", line 4, in <module>
+    for i in range(n - 1, -1, -1):
+             ~~~~~^^^^^^^^^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-a9c6994b\main.py", line 4, in <module>
+    for i in range(n - 1, -1, -1):
+             ~~~~~^^^^^^^^^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-_ttm9xb4\main.py", line 1, in <module>
+    n = float(input())
+ValueError: could not convert string to float: '79 38 50 89 14 -27 -85 85 -57 -77 -6 74 37 -23 16 24 -27 44 68 -27 83 -28 49 71 -46 -13 -98 -1 -29 50 -26 46 29 -91 84 -84 -8 -60 -35 77 -29 -78 -72 -90 61 37 85 -35 77 -16 -4 2 -72 -55 -87 31 71 75 95 22 99 -98 -93 -79 45 24 93 64 -79 -53 -35 35 -50 54 28 14 81 -42 -93 40 -19 -56 33 -43 81 22 70 21 52 -4 59 -70 44 -82 89 -52 4 -84 30 -67'

@@ -1,0 +1,5 @@
+s = input()
+tu = input()
+ds = s.split()
+dem = ds.count(tu)
+print(dem)

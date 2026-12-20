@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-xc08895a\main.py", line 9, in <module>
+    print(count_occurrences(a,x))
+          ~~~~~~~~~~~~~~~~~^^^^^
+TypeError: count_occurrences() takes 1 positional argument but 2 were given
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-f8ytav58\main.py", line 9, in <module>
+    print(count_occurrences(a,x))
+          ~~~~~~~~~~~~~~~~~^^^^^
+TypeError: count_occurrences() takes 1 positional argument but 2 were given
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-oswjobr0\main.py", line 9, in <module>
+    print(count_occurrences(a,x))
+          ~~~~~~~~~~~~~~~~~^^^^^
+TypeError: count_occurrences() takes 1 positional argument but 2 were given
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-cosjei2y\main.py", line 9, in <module>
+    print(count_occurrences(a,x))
+          ~~~~~~~~~~~~~~~~~^^^^^
+TypeError: count_occurrences() takes 1 positional argument but 2 were given
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-h675tohz\main.py", line 9, in <module>
+    print(count_occurrences(a,x))
+          ~~~~~~~~~~~~~~~~~^^^^^
+TypeError: count_occurrences() takes 1 positional argument but 2 were given
