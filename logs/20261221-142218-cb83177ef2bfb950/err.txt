@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-9nzbr406\main.py", line 10
+    elif b**2 - 4*a*c = 0:
+         ^^^^^^^^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #2 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-wc59ejoh\main.py", line 10
+    elif b**2 - 4*a*c = 0:
+         ^^^^^^^^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #3 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-o7qkgf46\main.py", line 10
+    elif b**2 - 4*a*c = 0:
+         ^^^^^^^^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #4 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-39bnv3_3\main.py", line 10
+    elif b**2 - 4*a*c = 0:
+         ^^^^^^^^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #5 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-jzol0c_7\main.py", line 10
+    elif b**2 - 4*a*c = 0:
+         ^^^^^^^^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #6 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-hp81qt40\main.py", line 10
+    elif b**2 - 4*a*c = 0:
+         ^^^^^^^^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #7 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-8ibgvsdw\main.py", line 10
+    elif b**2 - 4*a*c = 0:
+         ^^^^^^^^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #8 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-n25brxcy\main.py", line 10
+    elif b**2 - 4*a*c = 0:
+         ^^^^^^^^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #9 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-nn31dr8i\main.py", line 10
+    elif b**2 - 4*a*c = 0:
+         ^^^^^^^^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #10 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-m4yk77ac\main.py", line 10
+    elif b**2 - 4*a*c = 0:
+         ^^^^^^^^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?

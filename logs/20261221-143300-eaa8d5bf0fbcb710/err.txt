@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-4g56kns7\main.py", line 5, in <module>
+    ds += i
+TypeError: 'int' object is not iterable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-n33vez93\main.py", line 5, in <module>
+    ds += i
+TypeError: 'int' object is not iterable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-e7mvxny6\main.py", line 5, in <module>
+    ds += i
+TypeError: 'int' object is not iterable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-29e3pr13\main.py", line 5, in <module>
+    ds += i
+TypeError: 'int' object is not iterable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-t0ew1wo5\main.py", line 5, in <module>
+    ds += i
+TypeError: 'int' object is not iterable
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-m7xgt2kt\main.py", line 5, in <module>
+    ds += i
+TypeError: 'int' object is not iterable
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-cu31wkbd\main.py", line 5, in <module>
+    ds += i
+TypeError: 'int' object is not iterable
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-oylzyc5_\main.py", line 5, in <module>
+    ds += i
+TypeError: 'int' object is not iterable
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-82u28hjk\main.py", line 5, in <module>
+    ds += i
+TypeError: 'int' object is not iterable
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-yrab7nob\main.py", line 5, in <module>
+    ds += i
+TypeError: 'int' object is not iterable
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-0h1m128z\main.py", line 5, in <module>
+    ds += i
+TypeError: 'int' object is not iterable
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-74nb1mo2\main.py", line 5, in <module>
+    ds += i
+TypeError: 'int' object is not iterable

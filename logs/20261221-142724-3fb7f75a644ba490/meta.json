@@ -1,0 +1,38 @@
+[
+  {
+    "run": 1,
+    "start": "2026-12-21T14:27:24.709",
+    "duration_s": 0.207,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  },
+  {
+    "run": 2,
+    "start": "2026-12-21T14:27:24.944",
+    "duration_s": 0.19,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  },
+  {
+    "run": 3,
+    "start": "2026-12-21T14:27:25.160",
+    "duration_s": 0.185,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  },
+  {
+    "run": 4,
+    "start": "2026-12-21T14:27:25.364",
+    "duration_s": 0.167,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  }
+]

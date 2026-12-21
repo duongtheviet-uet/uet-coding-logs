@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-cbo_k_lq\main.py", line 2, in <module>
+    tong = a**2 *6
+           ^
+NameError: name 'a' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-o2d4usqf\main.py", line 2, in <module>
+    tong = a**2 *6
+           ^
+NameError: name 'a' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-i_63_irj\main.py", line 2, in <module>
+    tong = a**2 *6
+           ^
+NameError: name 'a' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-cgvo4d3g\main.py", line 2, in <module>
+    tong = a**2 *6
+           ^
+NameError: name 'a' is not defined

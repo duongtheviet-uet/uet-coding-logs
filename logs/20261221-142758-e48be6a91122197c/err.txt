@@ -1,0 +1,40 @@
+=== #1 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-dzipfv8k\main.py", line 7
+    print(f"{a/b:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 7)
+=== #2 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-dou0qm7k\main.py", line 7
+    print(f"{a/b:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 7)
+=== #3 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-u9gt141i\main.py", line 7
+    print(f"{a/b:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 7)
+=== #4 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-02l0_vx5\main.py", line 7
+    print(f"{a/b:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 7)
+=== #5 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-zttrxqlg\main.py", line 7
+    print(f"{a/b:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 7)
+=== #6 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-57_bktdu\main.py", line 7
+    print(f"{a/b:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 7)
+=== #7 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-85kqvn0i\main.py", line 7
+    print(f"{a/b:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 7)
+=== #8 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-elnlqvyy\main.py", line 7
+    print(f"{a/b:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 7)

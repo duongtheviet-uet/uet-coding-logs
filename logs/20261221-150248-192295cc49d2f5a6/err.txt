@@ -1,0 +1,36 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-enp2_ktg\main.py", line 7, in <module>
+    ok = Flase
+         ^^^^^
+NameError: name 'Flase' is not defined. Did you mean: 'False'?
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-16j9ye1w\main.py", line 7, in <module>
+    ok = Flase
+         ^^^^^
+NameError: name 'Flase' is not defined. Did you mean: 'False'?
+=== #17 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-v1wux3g3\main.py", line 7, in <module>
+    ok = Flase
+         ^^^^^
+NameError: name 'Flase' is not defined. Did you mean: 'False'?
+=== #24 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-aqaz1uti\main.py", line 7, in <module>
+    ok = Flase
+         ^^^^^
+NameError: name 'Flase' is not defined. Did you mean: 'False'?
+=== #32 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-yx1ba14c\main.py", line 7, in <module>
+    ok = Flase
+         ^^^^^
+NameError: name 'Flase' is not defined. Did you mean: 'False'?
+=== #39 ===
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-0srafv4b\main.py", line 7, in <module>
+    ok = Flase
+         ^^^^^
+NameError: name 'Flase' is not defined. Did you mean: 'False'?

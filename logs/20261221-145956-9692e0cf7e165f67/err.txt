@@ -1,0 +1,75 @@
+=== #1 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-872mzvq1\main.py", line 6
+    elsse:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'else'?
+=== #2 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-gaq9h73_\main.py", line 6
+    elsse:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'else'?
+=== #3 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-grgtackd\main.py", line 6
+    elsse:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'else'?
+=== #4 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-7mcnn2vl\main.py", line 6
+    elsse:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'else'?
+=== #5 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-jnja6gap\main.py", line 6
+    elsse:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'else'?
+=== #6 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-oc0n1hyv\main.py", line 6
+    elsse:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'else'?
+=== #7 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-ncxi20tr\main.py", line 6
+    elsse:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'else'?
+=== #8 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-prko9ize\main.py", line 6
+    elsse:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'else'?
+=== #9 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-3v8kq11e\main.py", line 6
+    elsse:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'else'?
+=== #10 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-tac7pxkr\main.py", line 6
+    elsse:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'else'?
+=== #11 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-ti4q6okl\main.py", line 6
+    elsse:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'else'?
+=== #12 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-832rt8g9\main.py", line 6
+    elsse:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'else'?
+=== #13 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-gwu54bjn\main.py", line 6
+    elsse:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'else'?
+=== #14 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-0xsnrsc9\main.py", line 6
+    elsse:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'else'?
+=== #15 ===
+  File "C:\Users\Administrator\AppData\Local\Temp\py-run-nrl5sdv9\main.py", line 6
+    elsse:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'else'?
